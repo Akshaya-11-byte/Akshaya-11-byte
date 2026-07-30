@@ -12,4 +12,4 @@
 
 * LinkedIn: linkedin.com/in/battinala-akshaya-43869a33b
 * GitHub: github.com/Akshaya-11-byte
-* Portfolio: akshaya-portfolio.vercel.app
+* Portfolio: lambent-cranachan-e2e0ae.netlify.app/
